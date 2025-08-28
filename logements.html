@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logements - UNILOGIS</title>
+    <link rel="stylesheet" href="logements.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header with Login Button -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <div class="logo">
+                    <i class="fas fa-home"></i>
+                    <span>UNILOGIS</span>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="logements.html" class="active">Logements</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                      <button class="btn btn-primary login-btn">
+                    <i class="fas fa-user"></i>
+                    Se connecter
+                </button>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Nos Logements Étudiants</h1>
+            <p>Trouvez le logement parfait pour vos études</p>
+        </div>
+    </section>
+
+    <!-- Filters Section -->
+    <section class="filters-section">
+        <div class="container">
+            <div class="filters-container">
+                <h3><i class="fas fa-filter"></i> Filtres</h3>
+                <div class="filters-grid">
+                    <div class="filter-group">
+                        <label for="type-filter">Type de logement</label>
+                        <select id="type-filter">
+                            <option value="">Tous les types</option>
+                            <option value="chambre">Chambres</option>
+                            <option value="studio">Studio Moderne</option>
+                            <option value="t2">Appartement 2 chambres</option>
+                            <option value="t3">Appartement 3 chambres</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="price-filter">Prix maximum</label>
+                        <select id="price-filter">
+                            <option value="">Tous les prix</option>
+                            <option value="400">Jusqu'à 400€</option>
+                            <option value="600">Jusqu'à 600€</option>
+                            <option value="800">Jusqu'à 800€</option>
+                            <option value="1000">Jusqu'à 1000€</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="availability-filter">Disponibilité</label>
+                        <select id="availability-filter">
+                            <option value="">Toutes</option>
+                            <option value="available">Disponible</option>
+                            <option value="soon">Bientôt disponible</option>
+                        </select>
+                    </div>
+                    
+                    <button class="btn btn-primary apply-filters">
+                        <i class="fas fa-search"></i>
+                        Appliquer les filtres
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Housing Categories -->
+    <section class="housing-categories">
+        <div class="container">
+            <!-- Category: Chambres -->
+            <div class="category-section" data-category="chambre">
+                <h2><i class="fas fa-bed"></i> Chambres</h2>
+                <p class="category-description">Chambres confortables avec espaces communs partagés</p>
+                
+                <div class="housing-grid">
+                    <div class="housing-card" data-type="chambre" data-price="350" data-availability="available" data-id="chambre-1">
+                        <div class="housing-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                            <div class="availability-badge available">Disponible</div>
+                        </div>
+                        <div class="housing-info">
+                            <h4>Chambre Standard</h4>
+                            <p class="housing-price">350€/mois</p>
+                            <p class="housing-location">Résidence Universitaire Centre</p>
+                            <div class="housing-features">
+                                <span><i class="fas fa-wifi"></i> WiFi inclus</span>
+                                <span><i class="fas fa-shower"></i> Salle de bain partagée</span>
+                            </div>
+                            <button class="btn btn-outline view-details" data-id="chambre-1">Voir détails</button>
+                        </div>
+                    </div>
+                    
+                    <div class="housing-card" data-type="chambre" data-price="380" data-availability="available" data-id="chambre-2">
+                        <div class="housing-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                            <div class="availability-badge available">Disponible</div>
+                        </div>
+                        <div class="housing-info">
+                            <h4>Chambre Premium</h4>
+                            <p class="housing-price">380€/mois</p>
+                            <p class="housing-location">Résidence Universitaire Nord</p>
+                            <div class="housing-features">
+                                <span><i class="fas fa-wifi"></i> WiFi inclus</span>
+                                <span><i class="fas fa-bath"></i> Salle de bain privée</span>
+                            </div>
+                            <button class="btn btn-outline view-details" data-id="chambre-2">Voir détails</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category: Studio Moderne -->
+            <div class="category-section" data-category="studio">
+                <h2><i class="fas fa-home"></i> Studio Moderne</h2>
+                <p class="category-description">Studios entièrement équipés pour une vie étudiante autonome</p>
+                
+                <div class="housing-grid">
+                    <div class="housing-card" data-type="studio" data-price="520" data-availability="available" data-id="studio-1">
+                        <div class="housing-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                            <div class="availability-badge available">Disponible</div>
+                        </div>
+                        <div class="housing-info">
+                            <h4>Studio Centre-ville</h4>
+                            <p class="housing-price">520€/mois</p>
+                            <p class="housing-location">Centre-ville, proche transports</p>
+                            <div class="housing-features">
+                                <span><i class="fas fa-kitchen-set"></i> Kitchenette équipée</span>
+                                <span><i class="fas fa-bath"></i> Salle de bain privée</span>
+                            </div>
+                            <button class="btn btn-outline view-details" data-id="studio-1">Voir détails</button>
+                        </div>
+                    </div>
+                    
+                    <div class="housing-card" data-type="studio" data-price="480" data-availability="soon" data-id="studio-2">
+                        <div class="housing-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                            <div class="availability-badge soon">Bientôt disponible</div>
+                        </div>
+                        <div class="housing-info">
+                            <h4>Studio Campus</h4>
+                            <p class="housing-price">480€/mois</p>
+                            <p class="housing-location">Campus universitaire</p>
+                            <div class="housing-features">
+                                <span><i class="fas fa-kitchen-set"></i> Kitchenette équipée</span>
+                                <span><i class="fas fa-parking"></i> Parking inclus</span>
+                            </div>
+                            <button class="btn btn-outline view-details" data-id="studio-2">Voir détails</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category: Appartement 2 chambres -->
+            <div class="category-section" data-category="t2">
+                <h2><i class="fas fa-building"></i> Appartement 2 chambres</h2>
+                <p class="category-description">Appartements spacieux parfaits pour la colocation</p>
+                
+                <div class="housing-grid">
+                    <div class="housing-card" data-type="t2" data-price="750" data-availability="available" data-id="t2-1">
+                        <div class="housing-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                            <div class="availability-badge available">Disponible</div>
+                        </div>
+                        <div class="housing-info">
+                            <h4>T2 Moderne</h4>
+                            <p class="housing-price">750€/mois</p>
+                            <p class="housing-location">Quartier étudiant</p>
+                            <div class="housing-features">
+                                <span><i class="fas fa-couch"></i> Salon spacieux</span>
+                                <span><i class="fas fa-kitchen-set"></i> Cuisine équipée</span>
+                            </div>
+                            <button class="btn btn-outline view-details" data-id="t2-1">Voir détails</button>
+                        </div>
+                    </div>
+                    
+                    <div class="housing-card" data-type="t2" data-price="680" data-availability="available" data-id="t2-2">
+                        <div class="housing-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                            <div class="availability-badge available">Disponible</div>
+                        </div>
+                        <div class="housing-info">
+                            <h4>T2 Rénové</h4>
+                            <p class="housing-price">680€/mois</p>
+                            <p class="housing-location">Proche université</p>
+                            <div class="housing-features">
+                                <span><i class="fas fa-balcony"></i> Balcon</span>
+                                <span><i class="fas fa-washing-machine"></i> Lave-linge inclus</span>
+                            </div>
+                            <button class="btn btn-outline view-details" data-id="t2-2">Voir détails</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category: Appartement 3 chambres -->
+            <div class="category-section" data-category="t3">
+                <h2><i class="fas fa-city"></i> Appartement 3 chambres</h2>
+                <p class="category-description">Grands appartements pour colocation à plusieurs</p>
+                
+                <div class="housing-grid">
+                    <div class="housing-card" data-type="t3" data-price="950" data-availability="available" data-id="t3-1">
+                        <div class="housing-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                            <div class="availability-badge available">Disponible</div>
+                        </div>
+                        <div class="housing-info">
+                            <h4>T3 Spacieux</h4>
+                            <p class="housing-price">950€/mois</p>
+                            <p class="housing-location">Centre-ville</p>
+                            <div class="housing-features">
+                                <span><i class="fas fa-couch"></i> Grand salon</span>
+                                <span><i class="fas fa-bath"></i> 2 salles de bain</span>
+                            </div>
+                            <button class="btn btn-outline view-details" data-id="t3-1">Voir détails</button>
+                        </div>
+                    </div>
+                    
+                    <div class="housing-card" data-type="t3" data-price="890" data-availability="soon" data-id="t3-2">
+                        <div class="housing-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                            <div class="availability-badge soon">Bientôt disponible</div>
+                        </div>
+                        <div class="housing-info">
+                            <h4>T3 Lumineux</h4>
+                            <p class="housing-price">890€/mois</p>
+                            <p class="housing-location">Quartier résidentiel</p>
+                            <div class="housing-features">
+                                <span><i class="fas fa-tree"></i> Vue sur jardin</span>
+                                <span><i class="fas fa-parking"></i> Parking privé</span>
+                            </div>
+                            <button class="btn btn-outline view-details" data-id="t3-2">Voir détails</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Housing Details Modal -->
+    <div class="modal" id="housing-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Détails du logement</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-image"></i>
+                    </div>
+                </div>
+                <div class="modal-info">
+                    <div class="price-availability">
+                        <span class="modal-price" id="modal-price">520€/mois</span>
+                        <span class="modal-availability" id="modal-availability">Disponible</span>
+                    </div>
+                    <p class="modal-location" id="modal-location">Centre-ville, proche transports</p>
+                    <div class="modal-description" id="modal-description">
+                        <h4>Description</h4>
+                        <p>Description détaillée du logement...</p>
+                    </div>
+                    <div class="modal-features" id="modal-features">
+                        <h4>Équipements</h4>
+                        <ul>
+                            <li><i class="fas fa-wifi"></i> WiFi haut débit</li>
+                            <li><i class="fas fa-kitchen-set"></i> Cuisine équipée</li>
+                            <li><i class="fas fa-bath"></i> Salle de bain privée</li>
+                        </ul>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn btn-primary reserve-btn" id="reserve-btn">
+                            <i class="fas fa-calendar-check"></i>
+                            Réserver ce logement
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reservation Modal -->
+    <div class="modal" id="reservation-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Réservation de logement</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="reservation-form">
+                    <h4 id="reservation-title">Studio Centre-ville</h4>
+                    <p id="reservation-price">520€/mois</p>
+                    
+                    <form id="reservation-form">
+                        <div class="form-group">
+                            <label for="start-date">Date de début</label>
+                            <input type="date" id="start-date" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="duration">Durée du bail</label>
+                            <select id="duration" required>
+                                <option value="">Choisir la durée</option>
+                                <option value="3">3 mois</option>
+                                <option value="6">6 mois</option>
+                                <option value="9">9 mois</option>
+                                <option value="12">12 mois</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="student-info">Informations étudiant</label>
+                            <textarea id="student-info" placeholder="École, niveau d'études, etc." required></textarea>
+                        </div>
+                        
+                        <div class="total-cost">
+                            <h4>Coût total: <span id="total-cost">0€</span></h4>
+                            <p class="cost-details">
+                                <span>Loyer mensuel: <span id="monthly-rent">520€</span></span><br>
+                                <span>Caution (1 mois): <span id="deposit">520€</span></span><br>
+                                <span>Frais de dossier: <span id="fees">50€</span></span>
+                            </p>
+                        </div>
+                        
+                        <div class="modal-actions">
+                            <button type="button" class="btn btn-secondary" id="cancel-reservation">Annuler</button>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-credit-card"></i>
+                                Procéder au paiement
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Payment Modal -->
+    <div class="modal" id="payment-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Paiement sécurisé</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="payment-summary">
+                    <h4>Récapitulatif</h4>
+                    <div class="payment-item">
+                        <span>Logement:</span>
+                        <span id="payment-housing">Studio Centre-ville</span>
+                    </div>
+                    <div class="payment-item">
+                        <span>Durée:</span>
+                        <span id="payment-duration">6 mois</span>
+                    </div>
+                    <div class="payment-item total">
+                        <span>Total à payer:</span>
+                        <span id="payment-total">1090€</span>
+                    </div>
+                </div>
+                
+                <div class="payment-methods">
+                    <h4>Mode de paiement</h4>
+                    <div class="payment-options">
+                        <label class="payment-option">
+                            <input type="radio" name="payment-method" value="card" checked>
+                            <span><i class="fas fa-credit-card"></i> Carte bancaire</span>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment-method" value="paypal">
+                            <span><i class="fab fa-paypal"></i> PayPal</span>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment-method" value="transfer">
+                            <span><i class="fas fa-university"></i> Virement bancaire</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary" id="cancel-payment">Annuler</button>
+                    <button type="button" class="btn btn-primary" id="confirm-payment">
+                        <i class="fas fa-lock"></i>
+                        Confirmer le paiement
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal" id="success-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-check-circle text-success"></i> Réservation confirmée</h3>
+            </div>
+            <div class="modal-body">
+                <div class="success-message">
+                    <p>Félicitations ! Votre réservation a été confirmée.</p>
+                    <p>Vous recevrez un email de confirmation avec tous les détails.</p>
+                    <div class="success-details">
+                        <h4>Détails de votre réservation:</h4>
+                        <p><strong>Logement:</strong> <span id="success-housing">Studio Centre-ville</span></p>
+                        <p><strong>Date de début:</strong> <span id="success-date">01/09/2024</span></p>
+                        <p><strong>Durée:</strong> <span id="success-duration">6 mois</span></p>
+                        <p><strong>Numéro de réservation:</strong> <span id="success-number">#RES-2024-001</span></p>
+                    </div>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-primary" id="close-success">
+                        <i class="fas fa-home"></i>
+                        Retour aux logements
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="fas fa-home"></i>
+                        <span>UNILOGIS</span>
+                    </div>
+                    <p>La plateforme de gestion résidentielle tout-en-un pour étudiants et jeunes actifs</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>NAVIGATION</h4>
+                        <ul>
+                            <li><a href="index.html">Accueil</a></li>
+                            <li><a href="logements.html">Logements</a></li>
+                            <li><a href="#apropos">À propos</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>LÉGAL</h4>
+                        <ul>
+                            <li><a href="#cgu">CGU</a></li>
+                            <li><a href="#confidentialite">Confidentialité</a></li>
+                            <li><a href="#cookies">Cookies</a></li>
+                            <li><a href="#mentions">Mentions légales</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 UNILOGIS. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

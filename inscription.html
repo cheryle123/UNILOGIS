@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription à UNILOGIS</title>
+    <link rel="stylesheet" href="inscription.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <!-- Icône de maison -->
+            <div class="icon-container">
+                <div class="home-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M3 9L12 2L21 9V20C21 20.5304 20.7893 21.0391 20.4142 21.4142C20.0391 21.7893 19.5304 22 19 22H5C4.46957 22 3.96086 21.7893 3.58579 21.4142C3.21071 21.0391 3 20.5304 3 20V9Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M9 22V12H15V22" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Titre et description -->
+            <h1 class="title">Inscription à UNILOGIS</h1>
+            <p class="description">Remplissez le formulaire pour accéder à nos logements universitaires de qualité</p>
+
+            <!-- Formulaire -->
+            <form id="inscriptionForm" class="form">
+                <!-- Nom -->
+                <div class="form-group">
+                    <label for="nom">Nom</label>
+                    <div class="input-container">
+                        <svg class="input-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 21V19C20 17.9391 19.5786 16.9217 18.8284 16.1716C18.0783 15.4214 17.0609 15 16 15H8C6.93913 15 5.92172 15.4214 5.17157 16.1716C4.42143 16.9217 4 17.9391 4 19V21" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="12" cy="7" r="4" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                    </div>
+                </div>
+
+                <!-- Prénom -->
+                <div class="form-group">
+                    <label for="prenom">Prénom</label>
+                    <div class="input-container">
+                        <svg class="input-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 21V19C20 17.9391 19.5786 16.9217 18.8284 16.1716C18.0783 15.4214 17.0609 15 16 15H8C6.93913 15 5.92172 15.4214 5.17157 16.1716C4.42143 16.9217 4 17.9391 4 19V21" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="12" cy="7" r="4" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required>
+                    </div>
+                </div>
+
+                <!-- Matricule -->
+                <div class="form-group">
+                    <label for="matricule">Matricule</label>
+                    <div class="input-container">
+                        <svg class="input-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" stroke="#9CA3AF" stroke-width="2"/>
+                            <line x1="16" y1="2" x2="16" y2="6" stroke="#9CA3AF" stroke-width="2"/>
+                            <line x1="8" y1="2" x2="8" y2="6" stroke="#9CA3AF" stroke-width="2"/>
+                            <line x1="3" y1="10" x2="21" y2="10" stroke="#9CA3AF" stroke-width="2"/>
+                        </svg>
+                        <input type="text" id="matricule" name="matricule" placeholder="Votre numéro de matricule" required>
+                    </div>
+                </div>
+
+                <!-- Mot de passe -->
+                <div class="form-group">
+                    <label for="password">Mot de passe</label>
+                    <div class="input-container">
+                        <svg class="input-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2" stroke="#9CA3AF" stroke-width="2"/>
+                            <circle cx="12" cy="16" r="1" fill="#9CA3AF"/>
+                            <path d="M7 11V7C7 5.67392 7.52678 4.40215 8.46447 3.46447C9.40215 2.52678 10.6739 2 12 2C13.3261 2 14.5979 2.52678 15.5355 3.46447C16.4732 4.40215 17 5.67392 17 7V11" stroke="#9CA3AF" stroke-width="2"/>
+                        </svg>
+                        <input type="password" id="password" name="password" placeholder="Votre mot de passe" required>
+                        <button type="button" class="password-toggle" onclick="togglePassword('password')">
+                            <svg class="eye-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 12S5 4 12 4S23 12 23 12S19 20 12 20S1 12 1 12Z" stroke="#9CA3AF" stroke-width="2"/>
+                                <circle cx="12" cy="12" r="3" stroke="#9CA3AF" stroke-width="2"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Confirmer mot de passe -->
+                <div class="form-group">
+                    <label for="confirmPassword">Confirmer mot de passe</label>
+                    <div class="input-container">
+                        <svg class="input-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2" stroke="#9CA3AF" stroke-width="2"/>
+                            <circle cx="12" cy="16" r="1" fill="#9CA3AF"/>
+                            <path d="M7 11V7C7 5.67392 7.52678 4.40215 8.46447 3.46447C9.40215 2.52678 10.6739 2 12 2C13.3261 2 14.5979 2.52678 15.5355 3.46447C16.4732 4.40215 17 5.67392 17 7V11" stroke="#9CA3AF" stroke-width="2"/>
+                        </svg>
+                        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirmez votre mot de passe" required>
+                        <button type="button" class="password-toggle" onclick="togglePassword('confirmPassword')">
+                            <svg class="eye-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 12S5 4 12 4S23 12 23 12S19 20 12 20S1 12 1 12Z" stroke="#9CA3AF" stroke-width="2"/>
+                                <circle cx="12" cy="12" r="3" stroke="#9CA3AF" stroke-width="2"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Niveau -->
+                <div class="form-group">
+                    <label for="niveau">Niveau</label>
+                    <div class="select-container">
+                        <select id="niveau" name="niveau" required>
+                            <option value="">Sélectionnez votre niveau</option>
+                            <option value="licence1">Licence 1</option>
+                            <option value="licence2">Licence 2</option>
+                            <option value="licence3">Licence 3</option>
+                            <option value="master1">Master 1</option>
+                            <option value="master2">Master 2</option>
+                            <option value="doctorat">Doctorat</option>
+                        </select>
+                        <svg class="select-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 9L12 15L18 9" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Département -->
+                <div class="form-group">
+                    <label for="departement">Département</label>
+                    <div class="select-container">
+                        <select id="departement" name="departement" required>
+                            <option value="">Sélectionnez votre département</option>
+                            <option value="informatique">Informatique</option>
+                            <option value="mathematiques">Mathématiques</option>
+                            <option value="physique">Physique</option>
+                            <option value="chimie">Chimie</option>
+                            <option value="biologie">Biologie</option>
+                            <option value="economie">Économie</option>
+                            <option value="droit">Droit</option>
+                            <option value="lettres">Lettres</option>
+                            <option value="histoire">Histoire</option>
+                            <option value="geographie">Géographie</option>
+                        </select>
+                        <svg class="select-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 9L12 15L18 9" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Filière -->
+                <div class="form-group">
+                    <label for="filiere">Filière</label>
+                    <div class="select-container">
+                        <select id="filiere" name="filiere" required>
+                            <option value="">Sélectionnez votre filière</option>
+                            <option value="genie-logiciel">Génie Logiciel</option>
+                            <option value="reseaux-telecom">Réseaux et Télécommunications</option>
+                            <option value="systemes-info">Systèmes d'Information</option>
+                            <option value="intelligence-artificielle">Intelligence Artificielle</option>
+                            <option value="cybersecurite">Cybersécurité</option>
+                        </select>
+                        <svg class="select-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 9L12 15L18 9" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Bouton de soumission -->
+                <button type="submit" class="submit-btn"><a href="acceuil.html">S'inscrire maintenant</a></button><br><br>
+                <hr>
+                <h5>Vous avez déjà un compte?</p>
+        <a href="connexion.html"><p>se connecter</p></a>
+            
+            </form>
+        </div>
+    </div>
+
+    <script src="inscriptionscript.js"></script>
+</body>
+</html>

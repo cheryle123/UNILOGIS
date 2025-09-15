@@ -23,12 +23,11 @@
     </label>
     <nav class="nav-menu">
       <ul>
-        <li><a href="#services">Services</a></li>
         <li><a href="logements.html">Logements</a></li>
         <li><a href="#about">À propos</a></li>
-        <li><a href="#contact">Contact</a></li>
-         <a href="connexion.html"><button class="btn">Se connecter</button></a>
-        <a href="inscription.html"><button class="btn">S'inscrire</button></a>
+        <li><a href="contact.html">Contact</a></li>
+         <a href="connexion.html"><button class="btn"><i class="fas fa-user"></i>Se connecter</button></a>
+        <a href="inscription.html"><button class="btn"><i class="fas fa-user"></i>S'inscrire</button></a>
       </ul>
     </nav>
         </div>
@@ -161,8 +160,8 @@
                             </div>
                         </div>
                         <div class="housing-info">
-                            <h4>Studio Moderne Centre-ville</h4>
-                            <p class="housing-price">450€/mois</p>
+                            <h4>Studio Moderne</h4>
+                            <p class="housing-price">45000frs/mois</p>
                             <p class="housing-location">Proche université</p>
                             <button class="btn btn-outline">Voir détails</button>
                         </div>
@@ -175,8 +174,8 @@
                             </div>
                         </div>
                         <div class="housing-info">
-                            <h4>T1 Résidence Étudiante</h4>
-                            <p class="housing-price">520€/mois</p>
+                            <h4> Appartements Étudiant</h4>
+                            <p class="housing-price">70000frs/mois</p>
                             <p class="housing-location">Campus universitaire</p>
                             <button class="btn btn-outline">Voir détails</button>
                         </div>
@@ -242,6 +241,59 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+   <script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Menu burger responsive
+    const navToggle = document.getElementById('nav-toggle');
+    const navMenu = document.querySelector('.nav-menu');
+    navToggle.addEventListener('change', function() {
+        if (navToggle.checked) {
+            navMenu.style.display = 'block';
+        } else {
+            navMenu.style.display = '';
+        }
+    });
+
+    // Boutons "Découvrir nos logements" et "Voir détails"
+    document.querySelectorAll('.btn.btn-primary, .btn.btn-outline').forEach(btn => {
+        btn.addEventListener('click', function(e) {
+            if (btn.textContent.includes('Découvrir')) {
+                // Scroll vers la section logements
+                document.querySelector('.student-housing').scrollIntoView({behavior: 'smooth'});
+            }
+            if (btn.textContent.includes('Voir détails')) {
+                // Affiche une modale ou une alerte (à personnaliser)
+                alert("Détails du logement : " + btn.closest('.housing-info').querySelector('h4').textContent);
+            }
+        });
+    });
+
+    // Bouton "En savoir plus"
+    document.querySelectorAll('.btn.btn-secondary').forEach(btn => {
+        btn.addEventListener('click', function(e) {
+            document.querySelector('.about').scrollIntoView({behavior: 'smooth'});
+        });
+    });
+
+    // Boutons "Se connecter" et "S'inscrire"
+    document.querySelectorAll('.nav-menu .btn').forEach(btn => {
+        btn.addEventListener('click', function(e) {
+            // Redirection déjà gérée par le href, rien à faire ici
+        });
+    });
+
+    // Navigation footer
+    document.querySelectorAll('.footer-column ul li a').forEach(link => {
+        link.addEventListener('click', function(e) {
+            const href = link.getAttribute('href');
+            if (href.startsWith('#')) {
+                e.preventDefault();
+                const section = document.querySelector(href);
+                if (section) section.scrollIntoView({behavior: 'smooth'});
+            }
+        });
+    });
+});
+</script>
 </body>
 </html>

@@ -93,7 +93,7 @@ document.addEventListener('DOMContentLoaded', function() {
             if (value && value.length < 8) {
                 isValid = false;
                 errorMessage = 'Le mot de passe doit contenir au moins 8 caractères';
-            } else if (value && !/(?=.[a-z])(?=.[A-Z])(?=.*\d)/.test(value)) {
+            } else if (value && !/(?=.*[a-z])(?=.*[A-Z])(?=.*\d)/.test(value)) {
                 isValid = false;
                 errorMessage = 'Le mot de passe doit contenir au moins une minuscule, une majuscule et un chiffre';
             }
@@ -216,10 +216,10 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Gestion de la soumission du formulaire
     form.addEventListener('submit', function(e) {
-        e.preventDefault();
-
+        
         // Validation finale
         if (!checkFormValidity()) {
+            e.preventDefault();
             // Faire défiler vers le premier champ avec erreur
             const firstError = form.querySelector('.form-group.error');
             if (firstError) {
@@ -234,17 +234,17 @@ document.addEventListener('DOMContentLoaded', function() {
         submitBtn.disabled = true;
 
         // Simuler l'envoi des données
-        setTimeout(() => {
-            // Récupérer les données du formulaire
-            const formData = new FormData(form);
-            const data = Object.fromEntries(formData.entries());
+        // setTimeout(() => {
+        //     // Récupérer les données du formulaire
+        //     const formData = new FormData(form);
+        //     const data = Object.fromEntries(formData.entries());
 
-            // Afficher les données dans la console (pour le développement)
-            console.log('Données d\'inscription:', data);
+        //     // Afficher les données dans la console (pour le développement)
+        //     console.log('Données d\'inscription:', data);
 
-            // Simulation d'une réponse réussie
-            showSuccessMessage();
-        }, 2000);
+        //     // Simulation d'une réponse réussie
+        //     showSuccessMessage();
+        // }, 2000);
     });
 
     // Afficher un message de succès

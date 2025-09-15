@@ -17,16 +17,14 @@
                     <span>UNILOGIS</span>
                 </div>
             </div>
+             
             <nav class="nav-menu">
                 <ul class="nav-links">
                     <li><a href="index.html">Accueil</a></li>
                     <li><a href="logements.html" class="active">Logements</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                      <button class="btn btn-primary login-btn">
-                    <i class="fas fa-user"></i>
-                    Se connecter
-                </button>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="profil.html"><i class="fas fa-user"></i> profil</a></li>
+                      
                 </ul>
             </nav>
         </div>
@@ -61,10 +59,14 @@
                         <label for="price-filter">Prix maximum</label>
                         <select id="price-filter">
                             <option value="">Tous les prix</option>
-                            <option value="400">Jusqu'à 400€</option>
-                            <option value="600">Jusqu'à 600€</option>
-                            <option value="800">Jusqu'à 800€</option>
-                            <option value="1000">Jusqu'à 1000€</option>
+                            <option value="20000">Jusqu'à 20000frs</option>
+                            <option value="30000">Jusqu'à 30000frs</option>
+                            <option value="40000">Jusqu'à 40000frs</option>
+                            <option value="45000">Jusqu'à 45000frs</option>
+                            <option value="700000">Jusqu'à 70000frs</option>
+                            <option value="90000">Jusqu'à 90000frs</option>
+                            <option value="110000">Jusqu'à 110000frs</option>
+                            <option value="130000">Jusqu'à 130000frs</option>
                         </select>
                     </div>
                     
@@ -95,7 +97,7 @@
                 <p class="category-description">Chambres confortables avec espaces communs partagés</p>
                 
                 <div class="housing-grid">
-                    <div class="housing-card" data-type="chambre" data-price="350" data-availability="available" data-id="chambre-1">
+                    <div class="housing-card" data-type="chambre" data-price="20000" data-availability="available" data-id="chambre-1">
                         <div class="housing-image">
                             <div class="image-placeholder">
                                 <i class="fas fa-image"></i>
@@ -104,17 +106,17 @@
                         </div>
                         <div class="housing-info">
                             <h4>Chambre Standard</h4>
-                            <p class="housing-price">350€/mois</p>
-                            <p class="housing-location">Résidence Universitaire Centre</p>
+                            <p class="housing-price">20000frs/mois</p>
+                            <p class="housing-location">Résidence Universitaire</p>
                             <div class="housing-features">
                                 <span><i class="fas fa-wifi"></i> WiFi inclus</span>
-                                <span><i class="fas fa-shower"></i> Salle de bain partagée</span>
+                                <span><i class="fas fa-shower"></i> Salle de bain partagés</span>
                             </div>
                             <button class="btn btn-outline view-details" data-id="chambre-1">Voir détails</button>
                         </div>
                     </div>
                     
-                    <div class="housing-card" data-type="chambre" data-price="380" data-availability="available" data-id="chambre-2">
+                    <div class="housing-card" data-type="chambre" data-price="30000" data-availability="available" data-id="chambre-2">
                         <div class="housing-image">
                             <div class="image-placeholder">
                                 <i class="fas fa-image"></i>
@@ -123,8 +125,8 @@
                         </div>
                         <div class="housing-info">
                             <h4>Chambre Premium</h4>
-                            <p class="housing-price">380€/mois</p>
-                            <p class="housing-location">Résidence Universitaire Nord</p>
+                            <p class="housing-price">30000frs/mois</p>
+                            <p class="housing-location">Résidence Universitaire </p>
                             <div class="housing-features">
                                 <span><i class="fas fa-wifi"></i> WiFi inclus</span>
                                 <span><i class="fas fa-bath"></i> Salle de bain privée</span>
@@ -141,7 +143,7 @@
                 <p class="category-description">Studios entièrement équipés pour une vie étudiante autonome</p>
                 
                 <div class="housing-grid">
-                    <div class="housing-card" data-type="studio" data-price="520" data-availability="available" data-id="studio-1">
+                    <div class="housing-card" data-type="studio" data-price="40000" data-availability="available" data-id="studio-1">
                         <div class="housing-image">
                             <div class="image-placeholder">
                                 <i class="fas fa-image"></i>
@@ -149,18 +151,18 @@
                             <div class="availability-badge available">Disponible</div>
                         </div>
                         <div class="housing-info">
-                            <h4>Studio Centre-ville</h4>
-                            <p class="housing-price">520€/mois</p>
-                            <p class="housing-location">Centre-ville, proche transports</p>
+                            <h4>Studio moderne</h4>
+                            <p class="housing-price">40000frs/mois</p>
+                            <p class="housing-location">Est Résidence Universitaire</p>
                             <div class="housing-features">
-                                <span><i class="fas fa-kitchen-set"></i> Kitchenette équipée</span>
+                                <span><i class="fas fa-kitchen-set"></i> Cuisine équipée</span>
                                 <span><i class="fas fa-bath"></i> Salle de bain privée</span>
                             </div>
                             <button class="btn btn-outline view-details" data-id="studio-1">Voir détails</button>
                         </div>
                     </div>
                     
-                    <div class="housing-card" data-type="studio" data-price="480" data-availability="soon" data-id="studio-2">
+                    <div class="housing-card" data-type="studio" data-price="45000" data-availability="soon" data-id="studio-2">
                         <div class="housing-image">
                             <div class="image-placeholder">
                                 <i class="fas fa-image"></i>
@@ -168,11 +170,11 @@
                             <div class="availability-badge soon">Bientôt disponible</div>
                         </div>
                         <div class="housing-info">
-                            <h4>Studio Campus</h4>
-                            <p class="housing-price">480€/mois</p>
-                            <p class="housing-location">Campus universitaire</p>
+                            <h4>Studio VIP</h4>
+                            <p class="housing-price">45000frs/mois</p>
+                            <p class="housing-location">Centre résidence universitaire</p>
                             <div class="housing-features">
-                                <span><i class="fas fa-kitchen-set"></i> Kitchenette équipée</span>
+                                <span><i class="fas fa-kitchen-set"></i> Cuisine équipée</span>
                                 <span><i class="fas fa-parking"></i> Parking inclus</span>
                             </div>
                             <button class="btn btn-outline view-details" data-id="studio-2">Voir détails</button>
@@ -187,7 +189,7 @@
                 <p class="category-description">Appartements spacieux parfaits pour la colocation</p>
                 
                 <div class="housing-grid">
-                    <div class="housing-card" data-type="t2" data-price="750" data-availability="available" data-id="t2-1">
+                    <div class="housing-card" data-type="t2" data-price="70000" data-availability="available" data-id="t2-1">
                         <div class="housing-image">
                             <div class="image-placeholder">
                                 <i class="fas fa-image"></i>
@@ -195,9 +197,9 @@
                             <div class="availability-badge available">Disponible</div>
                         </div>
                         <div class="housing-info">
-                            <h4>T2 Moderne</h4>
-                            <p class="housing-price">750€/mois</p>
-                            <p class="housing-location">Quartier étudiant</p>
+                            <h4>Appartements 2 chambres Moderne</h4>
+                            <p class="housing-price">70000frs/mois</p>
+                            <p class="housing-location">Ouest Résidence Universitaire</p>
                             <div class="housing-features">
                                 <span><i class="fas fa-couch"></i> Salon spacieux</span>
                                 <span><i class="fas fa-kitchen-set"></i> Cuisine équipée</span>
@@ -206,7 +208,7 @@
                         </div>
                     </div>
                     
-                    <div class="housing-card" data-type="t2" data-price="680" data-availability="available" data-id="t2-2">
+                    <div class="housing-card" data-type="t2" data-price="90000" data-availability="available" data-id="t2-2">
                         <div class="housing-image">
                             <div class="image-placeholder">
                                 <i class="fas fa-image"></i>
@@ -214,9 +216,9 @@
                             <div class="availability-badge available">Disponible</div>
                         </div>
                         <div class="housing-info">
-                            <h4>T2 Rénové</h4>
-                            <p class="housing-price">680€/mois</p>
-                            <p class="housing-location">Proche université</p>
+                            <h4>Appartement 2 chambres Rénové</h4>
+                            <p class="housing-price">90000frs/mois</p>
+                            <p class="housing-location"> Centre Résidence Universitaire</p>
                             <div class="housing-features">
                                 <span><i class="fas fa-balcony"></i> Balcon</span>
                                 <span><i class="fas fa-washing-machine"></i> Lave-linge inclus</span>
@@ -233,7 +235,7 @@
                 <p class="category-description">Grands appartements pour colocation à plusieurs</p>
                 
                 <div class="housing-grid">
-                    <div class="housing-card" data-type="t3" data-price="950" data-availability="available" data-id="t3-1">
+                    <div class="housing-card" data-type="t3" data-price="110000" data-availability="available" data-id="t3-1">
                         <div class="housing-image">
                             <div class="image-placeholder">
                                 <i class="fas fa-image"></i>
@@ -241,9 +243,9 @@
                             <div class="availability-badge available">Disponible</div>
                         </div>
                         <div class="housing-info">
-                            <h4>T3 Spacieux</h4>
-                            <p class="housing-price">950€/mois</p>
-                            <p class="housing-location">Centre-ville</p>
+                            <h4>Appartement 3 chambres Spacieux</h4>
+                            <p class="housing-price">110000frs/mois</p>
+                            <p class="housing-location">Centre Résidence Universitaire</p>
                             <div class="housing-features">
                                 <span><i class="fas fa-couch"></i> Grand salon</span>
                                 <span><i class="fas fa-bath"></i> 2 salles de bain</span>
@@ -252,7 +254,7 @@
                         </div>
                     </div>
                     
-                    <div class="housing-card" data-type="t3" data-price="890" data-availability="soon" data-id="t3-2">
+                    <div class="housing-card" data-type="t3" data-price="130000" data-availability="soon" data-id="t3-2">
                         <div class="housing-image">
                             <div class="image-placeholder">
                                 <i class="fas fa-image"></i>
@@ -260,9 +262,9 @@
                             <div class="availability-badge soon">Bientôt disponible</div>
                         </div>
                         <div class="housing-info">
-                            <h4>T3 Lumineux</h4>
-                            <p class="housing-price">890€/mois</p>
-                            <p class="housing-location">Quartier résidentiel</p>
+                            <h4>Appartement 3 chambres Lumineux</h4>
+                            <p class="housing-price">130000frs/mois</p>
+                            <p class="housing-location">Centre Résidence Universitaire</p>
                             <div class="housing-features">
                                 <span><i class="fas fa-tree"></i> Vue sur jardin</span>
                                 <span><i class="fas fa-parking"></i> Parking privé</span>
@@ -290,10 +292,10 @@
                 </div>
                 <div class="modal-info">
                     <div class="price-availability">
-                        <span class="modal-price" id="modal-price">520€/mois</span>
+                        <span class="modal-price" id="modal-price">45000frs/mois</span>
                         <span class="modal-availability" id="modal-availability">Disponible</span>
                     </div>
-                    <p class="modal-location" id="modal-location">Centre-ville, proche transports</p>
+                    <p class="modal-location" id="modal-location">Centre résidence universitaire</p>
                     <div class="modal-description" id="modal-description">
                         <h4>Description</h4>
                         <p>Description détaillée du logement...</p>
@@ -318,7 +320,7 @@
     </div>
 
     <!-- Reservation Modal -->
-    <div class="modal" id="reservation-modal">
+    <div class="modal" id="reservation-modal" >
         <div class="modal-content">
             <div class="modal-header">
                 <h3>Réservation de logement</h3>
@@ -326,53 +328,66 @@
             </div>
             <div class="modal-body">
                 <div class="reservation-form">
-                    <h4 id="reservation-title">Studio Centre-ville</h4>
-                    <p id="reservation-price">520€/mois</p>
+                    <h4 id="reservation-title">Studio Centre résidence universitaire</h4>
+                    <p id="reservation-price">45000frs/mois</p>
                     
-                    <form id="reservation-form">
-                        <div class="form-group">
-                            <label for="start-date">Date de début</label>
-                            <input type="date" id="start-date" required>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="duration">Durée du bail</label>
-                            <select id="duration" required>
-                                <option value="">Choisir la durée</option>
-                                <option value="3">3 mois</option>
-                                <option value="6">6 mois</option>
-                                <option value="9">9 mois</option>
-                                <option value="12">12 mois</option>
-                            </select>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="student-info">Informations étudiant</label>
-                            <textarea id="student-info" placeholder="École, niveau d'études, etc." required></textarea>
-                        </div>
-                        
-                        <div class="total-cost">
-                            <h4>Coût total: <span id="total-cost">0€</span></h4>
-                            <p class="cost-details">
-                                <span>Loyer mensuel: <span id="monthly-rent">520€</span></span><br>
-                                <span>Caution (1 mois): <span id="deposit">520€</span></span><br>
-                                <span>Frais de dossier: <span id="fees">50€</span></span>
-                            </p>
-                        </div>
-                        
-                        <div class="modal-actions">
-                            <button type="button" class="btn btn-secondary" id="cancel-reservation">Annuler</button>
-                            <button type="submit" class="btn btn-primary">
-                                <i class="fas fa-credit-card"></i>
-                                Procéder au paiement
-                            </button>
-                        </div>
-                    </form>
+                    <!-- ...existing code... -->
+<form id="reservation-form" action="reservation.php" method="POST" enctype="multipart/form-data">
+    <div class="form-group">
+        <label for="start-date">Date de début</label>
+        <input type="date" id="start-date" name="date_debut" required>
+    </div>
+    <div class="form-group">
+        <label for="duration">Durée du bail</label>
+        <select id="duration" name="duree" required>
+            <option value="">Choisir la durée</option>
+            <option value="3">3 mois</option>
+            <option value="6">6 mois</option>
+            <option value="9">9 mois</option>
+            <option value="12">12 mois</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="student-info">Informations étudiant</label>
+        <textarea id="student-info" name="infos_etudiant" placeholder="Niveau d'études, département, anciènneté etc." required></textarea>
+    </div>
+    <div class="total-cost">
+        <h4>Coût total: <span id="total-cost">0frs</span></h4>
+        <p class="cost-details">
+            <span>Loyer mensuel: <span id="monthly-rent">45000frs</span></span><br>
+            <span>Caution (1 mois): <span id="deposit">45000frs</span></span><br>
+            <span>Frais de dossier: <span id="fees">5000frs</span></span>
+        </p>
+    </div>
+    <label for="justificatif" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; font-weight: bold;">Justificatif étudiant (PDF ou image) <span style="color:red">*</span></label>
+    <br><br>
+    <input type="file" id="justificatif" name="justificatif" accept=".pdf,.jpg,.jpeg,.png" required>
+    <div class="modal-actions">
+        <button type="button" class="btn btn-secondary" id="cancel-reservation">Annuler</button>
+        <button type="submit" class="btn btn-primary">
+            <i class="fas fa-paper-plane"></i>
+            Envoyer la demande
+        </button>
+    </div>
+    <div class="reservation-info-message">
+        <i class="fas fa-info-circle"></i>
+        Le paiement ne sera possible qu'après validation de votre demande par l'administrateur. Vous recevrez une notification dès que votre réservation sera approuvée.
+    </div>
+</form>
+<!-- ...existing code... -->
                 </div>
             </div>
         </div>
     </div>
-
+    <script>
+        // Soumission réservation
+document.getElementById('reservation-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    document.getElementById('reservation-modal').classList.remove('active');
+    // document.getElementById('payment-modal').classList.add('active'); // SUPPRIMER cette ligne
+    alert("Votre demande de réservation a été envoyée. Vous pourrez payer après validation par l'administrateur.");
+});
+    </script>
     <!-- Payment Modal -->
     <div class="modal" id="payment-modal">
         <div class="modal-content">
@@ -385,7 +400,7 @@
                     <h4>Récapitulatif</h4>
                     <div class="payment-item">
                         <span>Logement:</span>
-                        <span id="payment-housing">Studio Centre-ville</span>
+                        <span id="payment-housing">Studio Centre frésidence universitaire</span>
                     </div>
                     <div class="payment-item">
                         <span>Durée:</span>
@@ -402,11 +417,11 @@
                     <div class="payment-options">
                         <label class="payment-option">
                             <input type="radio" name="payment-method" value="card" checked>
-                            <span><i class="fas fa-credit-card"></i> Carte bancaire</span>
+                            <span><i class="fas fa-money-bill-wave"></i> Orange Money</span>
                         </label>
                         <label class="payment-option">
                             <input type="radio" name="payment-method" value="paypal">
-                            <span><i class="fab fa-paypal"></i> PayPal</span>
+                            <span><i class="fas fa-money-bill-wave"></i> Mobile Money</span>
                         </label>
                         <label class="payment-option">
                             <input type="radio" name="payment-method" value="transfer">
@@ -496,6 +511,113 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Filtres
+    document.querySelector('.apply-filters').addEventListener('click', function() {
+        const type = document.getElementById('type-filter').value;
+        const price = document.getElementById('price-filter').value;
+        const availability = document.getElementById('availability-filter').value;
+        document.querySelectorAll('.housing-card').forEach(card => {
+            let show = true;
+            if(type && card.dataset.type !== type) show = false;
+            if(price && parseInt(card.dataset.price) > parseInt(price)) show = false;
+            if(availability && card.dataset.availability !== availability) show = false;
+            card.style.display = show ? '' : 'none';
+        });
+    });
+
+    // Voir détails logement
+    document.querySelectorAll('.view-details').forEach(btn => {
+        btn.addEventListener('click', function() {
+            const card = btn.closest('.housing-card');
+            document.getElementById('housing-modal').classList.add('active');
+            // Remplir les infos du modal
+            document.getElementById('modal-title').textContent = card.querySelector('h4').textContent;
+            document.getElementById('modal-price').textContent = card.querySelector('.housing-price').textContent;
+            document.getElementById('modal-availability').textContent = card.querySelector('.availability-badge').textContent;
+            document.getElementById('modal-location').textContent = card.querySelector('.housing-location').textContent;
+            // Description et équipements (exemple, à personnaliser)
+            document.getElementById('modal-description').querySelector('p').textContent = "Description détaillée du logement...";
+            document.getElementById('modal-features').querySelector('ul').innerHTML = card.querySelector('.housing-features').innerHTML
+                .replace(/<span>/g, '<li>').replace(/<\/span>/g, '</li>');
+            // Stocker infos pour réservation
+            document.getElementById('reserve-btn').dataset.price = card.dataset.price;
+            document.getElementById('reserve-btn').dataset.title = card.querySelector('h4').textContent;
+        });
+    });
+
+    // Fermer modale détails logement
+    document.querySelector('#housing-modal .modal-close').addEventListener('click', function() {
+        document.getElementById('housing-modal').classList.remove('active');
+    });
+
+    // Ouvrir modale réservation
+    document.getElementById('reserve-btn').addEventListener('click', function() {
+        document.getElementById('housing-modal').classList.remove('active');
+        document.getElementById('reservation-modal').classList.add('active');
+        // Remplir infos réservation
+        document.getElementById('reservation-title').textContent = this.dataset.title;
+        document.getElementById('reservation-price').textContent = this.dataset.price + "frs/mois";
+        document.getElementById('monthly-rent').textContent = this.dataset.price + "frs";
+        document.getElementById('deposit').textContent = this.dataset.price + "frs";
+        document.getElementById('fees').textContent = "5000frs";
+        document.getElementById('total-cost').textContent = "0frs";
+    });
+
+    // Fermer modale réservation
+    document.querySelector('#reservation-modal .modal-close').addEventListener('click', function() {
+        document.getElementById('reservation-modal').classList.remove('active');
+    });
+    document.getElementById('cancel-reservation').addEventListener('click', function() {
+        document.getElementById('reservation-modal').classList.remove('active');
+    });
+
+    // Calcul coût total réservation
+    document.getElementById('duration').addEventListener('change', function() {
+        const months = parseInt(this.value) || 0;
+        const price = parseInt(document.getElementById('reserve-btn').dataset.price) || 0;
+        const fees = 5000;
+        const total = months * price + price + fees;
+        document.getElementById('total-cost').textContent = total + "frs";
+    });
+
+    // Soumission réservation
+    document.getElementById('reservation-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        document.getElementById('reservation-modal').classList.remove('active');
+        document.getElementById('payment-modal').classList.add('active');
+        // Remplir infos paiement
+        document.getElementById('payment-housing').textContent = document.getElementById('reservation-title').textContent;
+        document.getElementById('payment-duration').textContent = document.getElementById('duration').value + " mois";
+        document.getElementById('payment-total').textContent = document.getElementById('total-cost').textContent;
+    });
+
+    // Fermer modale paiement
+    document.querySelector('#payment-modal .modal-close').addEventListener('click', function() {
+        document.getElementById('payment-modal').classList.remove('active');
+    });
+    document.getElementById('cancel-payment').addEventListener('click', function() {
+        document.getElementById('payment-modal').classList.remove('active');
+    });
+
+    // Confirmation paiement
+    document.getElementById('confirm-payment').addEventListener('click', function() {
+        document.getElementById('payment-modal').classList.remove('active');
+        document.getElementById('success-modal').classList.add('active');
+        // Remplir infos succès
+        document.getElementById('success-housing').textContent = document.getElementById('payment-housing').textContent;
+        document.getElementById('success-duration').textContent = document.getElementById('payment-duration').textContent;
+        document.getElementById('success-number').textContent = "#RES-" + new Date().getFullYear() + "-" + Math.floor(Math.random()*1000);
+        document.getElementById('success-date').textContent = document.getElementById('start-date').value;
+    });
+
+    // Fermer modale succès
+    document.getElementById('close-success').addEventListener('click', function() {
+        document.getElementById('success-modal').classList.remove('active');
+        window.scrollTo({top: 0, behavior: 'smooth'});
+    });
+});
+</script>
 </body>
 </html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion Administrateur - UNILOGIS</title>
+  
+    <link rel="stylesheet" href="adminConnexion.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+</head>
+<body>
+    <section class="login-section">
+        <div class="login-card">
+            <div class="login-header">
+                <div class="logo">
+                    <i class="fas fa-home"></i>
+                    <span>UNILOGIS</span>
+                </div>
+                <h2><i class="fas fa-user-shield"></i> Connexion Administrateur</h2>
+            </div>
+            <form id="admin-login-form" class="login-form">
+                <div class="form-group">
+                    <label for="admin-name"><i class="fas fa-user"></i> Nom d'utilisateur</label>
+                    <input type="text" id="admin-name" name="admin-name" required placeholder="Votre nom">
+                </div>
+                <div class="form-group">
+                    <label for="admin-password"><i class="fas fa-lock"></i> Mot de passe</label>
+                    <input type="password" id="admin-password" name="admin-password" required placeholder="Mot de passe">
+                </div>
+                <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-sign-in-alt"></i> Se connecter
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <script>
+    // Simulation de connexion (remplace par ton backend si besoin)
+    document.getElementById('admin-login-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const adminName = document.getElementById('admin-name').value.trim();
+        if(adminName) {
+            localStorage.setItem('adminName', adminName);
+            window.location.href = 'admin.html';
+        }
+    });
+    </script>
+</body>
+</html>

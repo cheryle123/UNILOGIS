@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Profil - UNILOGIS</title>
+    <link rel="stylesheet" href="profil.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header with Logout Button -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <div class="logo">
+                    <i class="fas fa-home"></i>
+                    <span>UNILOGIS</span>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="logements.html">Logements</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="user-menu">
+                    <div class="user-info">
+                        <img src="https://via.placeholder.com/40x40/6366f1/ffffff?text=MD" alt="Avatar" class="user-avatar">
+                        <span class="user-name">Marie Dubois</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="user-dropdown">
+                        <a href="profile.html" class="dropdown-item active">
+                            <i class="fas fa-user"></i>
+                            Mon Profil
+                        </a>
+                        <a href="#" class="dropdown-item" id="logout-btn">
+                            <i class="fas fa-sign-out-alt"></i>
+                            Se déconnecter
+                        </a>
+                    </div>
+                </div>
+                <button class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Mon Profil</h1>
+            <p>Gérez vos informations personnelles et accédez à vos services</p>
+        </div>
+    </section>
+
+    <!-- Profile Content -->
+    <section class="profile-section">
+        <div class="container">
+            <div class="profile-layout">
+                <!-- Sidebar Navigation -->
+                <aside class="profile-sidebar">
+                    <div class="profile-card">
+                        <div class="profile-avatar">
+                            <img src="https://via.placeholder.com/120x120/6366f1/ffffff?text=MD" alt="Marie Dubois" id="profile-image">
+                            <button class="avatar-edit-btn" id="edit-avatar-btn">
+                                <i class="fas fa-camera"></i>
+                            </button>
+                        </div>
+                        <h3>Marie Dubois</h3>
+                        <p class="profile-status">Étudiante en Master</p>
+                        <div class="profile-stats">
+                            <div class="stat">
+                                <span class="stat-number">1</span>
+                                <span class="stat-label">Logement actuel</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">3</span>
+                                <span class="stat-label">Réservations</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <nav class="profile-nav">
+                        <a href="#" class="nav-item active" data-section="personal-info">
+                            <i class="fas fa-user"></i>
+                            Informations personnelles
+                        </a>
+                        <a href="#" class="nav-item" data-section="current-housing">
+                            <i class="fas fa-home"></i>
+                            Logement actuel
+                        </a>
+                        <a href="#" class="nav-item" data-section="reservations">
+                            <i class="fas fa-calendar-alt"></i>
+                            Mes réservations
+                        </a>
+                        <a href="#" class="nav-item" data-section="documents">
+                            <i class="fas fa-file-alt"></i>
+                            Documents
+                        </a>
+                        <a href="#" class="nav-item" data-section="payments">
+                            <i class="fas fa-credit-card"></i>
+                            Paiements
+                        </a>
+                        <a href="#" class="nav-item" data-section="support">
+                            <i class="fas fa-headset"></i>
+                            Support
+                        </a>
+                        <a href="#" class="nav-item" data-section="settings">
+                            <i class="fas fa-cog"></i>
+                            Paramètres
+                        </a>
+                    </nav>
+                </aside>
+
+                <!-- Main Content -->
+                <main class="profile-content">
+                    <!-- Personal Information Section -->
+                    <div class="content-section active" id="personal-info">
+                        <div class="section-header">
+                            <h2>Informations personnelles</h2>
+                            <button class="btn btn-primary" id="edit-profile-btn">
+                                <i class="fas fa-edit"></i>
+                                Modifier
+                            </button>
+                        </div>
+                        
+                        <div class="info-grid">
+                            <div class="info-card">
+                                <h3>Informations de base</h3>
+                                <div class="info-row">
+                                    <label>Prénom</label>
+                                    <span class="info-value" data-field="firstName">Marie</span>
+                                </div>
+                                <div class="info-row">
+                                    <label>Nom</label>
+                                    <span class="info-value" data-field="lastName">Dubois</span>
+                                </div>
+                                <div class="info-row">
+                                    <label>Date de naissance</label>
+                                    <span class="info-value" data-field="birthDate">15/03/1999</span>
+                                </div>
+                                <div class="info-row">
+                                    <label>Sexe</label>
+                                    <span class="info-value" data-field="gender">Féminin</span>
+                                </div>
+                            </div>
+
+                            <div class="info-card">
+                                <h3>Contact</h3>
+                                <div class="info-row">
+                                    <label>E-mail</label>
+                                    <span class="info-value" data-field="email">marie.dubois@email.fr</span>
+                                </div>
+                                <div class="info-row">
+                                    <label>Téléphone</label>
+                                    <span class="info-value" data-field="phone">06 12 34 56 78</span>
+                                </div>
+                                <div class="info-row">
+                                    <label>Adresse</label>
+                                    <span class="info-value" data-field="address">123 Rue de la Paix, 69000 Lyon</span>
+                                </div>
+                            </div>
+
+                            <div class="info-card">
+                                <h3>Études</h3>
+                                <div class="info-row">
+                                    <label>Établissement</label>
+                                    <span class="info-value" data-field="university">Université de Lyon</span>
+                                </div>
+                                <div class="info-row">
+                                    <label>Niveau d'études</label>
+                                    <span class="info-value" data-field="studyLevel">Master 2</span>
+                                </div>
+                                <div class="info-row">
+                                    <label>Filière</label>
+                                    <span class="info-value" data-field="field">Informatique</span>
+                                </div>
+                                <div class="info-row">
+                                    <label>Année académique</label>
+                                    <span class="info-value" data-field="academicYear">2023-2024</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Current Housing Section -->
+                    <div class="content-section" id="current-housing">
+                        <div class="section-header">
+                            <h2>Logement actuel</h2>
+                            <span class="status-badge status-active">Actif</span>
+                        </div>
+                        
+                        <div class="housing-card">
+                            <div class="housing-image">
+                                <img src="https://via.placeholder.com/300x200/6366f1/ffffff?text=Studio" alt="Studio Centre-ville">
+                            </div>
+                            <div class="housing-details">
+                                <h3>Studio Centre-ville</h3>
+                                <p class="housing-address">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    15 Rue Victor Hugo, 69002 Lyon
+                                </p>
+                                <div class="housing-info">
+                                    <div class="info-item">
+                                        <i class="fas fa-euro-sign"></i>
+                                        <span>520€/mois</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <i class="fas fa-calendar"></i>
+                                        <span>Depuis le 01/09/2023</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <i class="fas fa-clock"></i>
+                                        <span>Bail jusqu'au 30/06/2024</span>
+                                    </div>
+                                </div>
+                                <div class="housing-features">
+                                    <span class="feature">Kitchenette équipée</span>
+                                    <span class="feature">Salle de bain privée</span>
+                                    <span class="feature">WiFi inclus</span>
+                                    <span class="feature">Proche transports</span>
+                                </div>
+                                <div class="housing-actions">
+                                    <button class="btn btn-outline">
+                                        <i class="fas fa-file-contract"></i>
+                                        Voir le contrat
+                                    </button>
+                                    <button class="btn btn-outline">
+                                        <i class="fas fa-tools"></i>
+                                        Signaler un problème
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Reservations Section -->
+                    <div class="content-section" id="reservations">
+                        <div class="section-header">
+                            <h2>Mes réservations</h2>
+                            <button class="btn btn-primary">
+                                <i class="fas fa-plus"></i>
+                                Nouvelle réservation
+                            </button>
+                        </div>
+                        
+                        <div class="reservations-list">
+                            <div class="reservation-card current">
+                                <div class="reservation-status">
+                                    <span class="status-badge status-active">Actuelle</span>
+                                </div>
+                                <div class="reservation-details">
+                                    <h4>Studio Centre-ville</h4>
+                                    <p>15 Rue Victor Hugo, 69002 Lyon</p>
+                                    <div class="reservation-dates">
+                                        <span><i class="fas fa-calendar-check"></i> Du 01/09/2023 au 30/06/2024</span>
+                                    </div>
+                                    <div class="reservation-price">
+                                        <span>520€/mois</span>
+                                    </div>
+                                </div>
+                                <div class="reservation-actions">
+                                    <button class="btn btn-sm btn-outline">Détails</button>
+                                </div>
+                            </div>
+
+                            <div class="reservation-card">
+                                <div class="reservation-status">
+                                    <span class="status-badge status-completed">Terminée</span>
+                                </div>
+                                <div class="reservation-details">
+                                    <h4>Chambre Premium</h4>
+                                    <p>Résidence Universitaire Nord</p>
+                                    <div class="reservation-dates">
+                                        <span><i class="fas fa-calendar-check"></i> Du 01/09/2022 au 30/06/2023</span>
+                                    </div>
+                                    <div class="reservation-price">
+                                        <span>380€/mois</span>
+                                    </div>
+                                </div>
+                                <div class="reservation-actions">
+                                    <button class="btn btn-sm btn-outline">Détails</button>
+                                </div>
+                            </div>
+
+                            <div class="reservation-card">
+                                <div class="reservation-status">
+                                    <span class="status-badge status-completed">Terminée</span>
+                                </div>
+                                <div class="reservation-details">
+                                    <h4>Chambre Standard</h4>
+                                    <p>Résidence Universitaire Centre</p>
+                                    <div class="reservation-dates">
+                                        <span><i class="fas fa-calendar-check"></i> Du 01/09/2021 au 30/06/2022</span>
+                                    </div>
+                                    <div class="reservation-price">
+                                        <span>350€/mois</span>
+                                    </div>
+                                </div>
+                                <div class="reservation-actions">
+                                    <button class="btn btn-sm btn-outline">Détails</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Documents Section -->
+                    <div class="content-section" id="documents">
+                        <div class="section-header">
+                            <h2>Documents</h2>
+                            <button class="btn btn-primary">
+                                <i class="fas fa-upload"></i>
+                                Télécharger un document
+                            </button>
+                        </div>
+                        
+                        <div class="documents-grid">
+                            <div class="document-category">
+                                <h3>Contrats de bail</h3>
+                                <div class="documents-list">
+                                    <div class="document-item">
+                                        <div class="document-icon">
+                                            <i class="fas fa-file-pdf"></i>
+                                        </div>
+                                        <div class="document-info">
+                                            <h4>Contrat Studio Centre-ville</h4>
+                                            <p>Téléchargé le 25/08/2023</p>
+                                            <span class="document-size">2.3 MB</span>
+                                        </div>
+                                        <div class="document-actions">
+                                            <button class="btn btn-sm btn-outline">
+                                                <i class="fas fa-download"></i>
+                                            </button>
+                                            <button class="btn btn-sm btn-outline">
+                                                <i class="fas fa-eye"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="document-category">
+                                <h3>Justificatifs</h3>
+                                <div class="documents-list">
+                                    <div class="document-item">
+                                        <div class="document-icon">
+                                            <i class="fas fa-file-image"></i>
+                                        </div>
+                                        <div class="document-info">
+                                            <h4>Carte d'identité</h4>
+                                            <p>Téléchargé le 20/08/2023</p>
+                                            <span class="document-size">1.2 MB</span>
+                                        </div>
+                                        <div class="document-actions">
+                                            <button class="btn btn-sm btn-outline">
+                                                <i class="fas fa-download"></i>
+                                            </button>
+                                            <button class="btn btn-sm btn-outline">
+                                                <i class="fas fa-eye"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <div class="document-item">
+                                        <div class="document-icon">
+                                            <i class="fas fa-file-alt"></i>
+                                        </div>
+                                        <div class="document-info">
+                                            <h4>Certificat de scolarité</h4>
+                                            <p>Téléchargé le 18/08/2023</p>
+                                            <span class="document-size">0.8 MB</span>
+                                        </div>
+                                        <div class="document-actions">
+                                            <button class="btn btn-sm btn-outline">
+                                                <i class="fas fa-download"></i>
+                                            </button>
+                                            <button class="btn btn-sm btn-outline">
+                                                <i class="fas fa-eye"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Payments Section -->
+                    <div class="content-section" id="payments">
+                        <div class="section-header">
+                            <h2>Paiements</h2>
+                            <button class="btn btn-primary">
+                                <i class="fas fa-credit-card"></i>
+                                Effectuer un paiement
+                            </button>
+                        </div>
+                        
+                        <div class="payments-overview">
+                            <div class="payment-card">
+                                <h3>Prochain paiement</h3>
+                                <div class="payment-amount">520€</div>
+                                <p>Échéance : 01/01/2024</p>
+                                <button class="btn btn-primary btn-sm">Payer maintenant</button>
+                            </div>
+                            
+                            <div class="payment-card">
+                                <h3>Solde du compte</h3>
+                                <div class="payment-amount text-success">0€</div>
+                                <p>Aucun impayé</p>
+                            </div>
+                        </div>
+
+                        <div class="payments-history">
+                            <h3>Historique des paiements</h3>
+                            <div class="payments-table">
+                                <div class="payment-row header">
+                                    <span>Date</span>
+                                    <span>Description</span>
+                                    <span>Montant</span>
+                                    <span>Statut</span>
+                                    <span>Actions</span>
+                                </div>
+                                <div class="payment-row">
+                                    <span>01/12/2023</span>
+                                    <span>Loyer Décembre 2023</span>
+                                    <span>520€</span>
+                                    <span><span class="status-badge status-completed">Payé</span></span>
+                                    <span>
+                                        <button class="btn btn-sm btn-outline">
+                                            <i class="fas fa-receipt"></i>
+                                        </button>
+                                    </span>
+                                </div>
+                                <div class="payment-row">
+                                    <span>01/11/2023</span>
+                                    <span>Loyer Novembre 2023</span>
+                                    <span>520€</span>
+                                    <span><span class="status-badge status-completed">Payé</span></span>
+                                    <span>
+                                        <button class="btn btn-sm btn-outline">
+                                            <i class="fas fa-receipt"></i>
+                                        </button>
+                                    </span>
+                                </div>
+                                <div class="payment-row">
+                                    <span>01/10/2023</span>
+                                    <span>Loyer Octobre 2023</span>
+                                    <span>520€</span>
+                                    <span><span class="status-badge status-completed">Payé</span></span>
+                                    <span>
+                                        <button class="btn btn-sm btn-outline">
+                                            <i class="fas fa-receipt"></i>
+                                        </button>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Support Section -->
+                    <div class="content-section" id="support">
+                        <div class="section-header">
+                            <h2>Support</h2>
+                            <button class="btn btn-primary">
+                                <i class="fas fa-plus"></i>
+                                Nouveau ticket
+                            </button>
+                        </div>
+                        
+                        <div class="support-options">
+                            <div class="support-card">
+                                <div class="support-icon">
+                                    <i class="fas fa-comments"></i>
+                                </div>
+                                <h3>Chat en direct</h3>
+                                <p>Discutez avec notre équipe support en temps réel</p>
+                                <button class="btn btn-primary">Démarrer le chat</button>
+                            </div>
+
+                            <div class="support-card">
+                                <div class="support-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <h3>Assistance téléphonique</h3>
+                                <p>Appelez-nous au 01 23 45 67 89</p>
+                                <button class="btn btn-outline">Appeler</button>
+                            </div>
+
+                            <div class="support-card">
+                                <div class="support-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <h3>E-mail</h3>
+                                <p>Envoyez-nous un e-mail à support@unilogis.fr</p>
+                                <button class="btn btn-outline">Envoyer un e-mail</button>
+                            </div>
+                        </div>
+
+                        <div class="support-tickets">
+                            <h3>Mes tickets de support</h3>
+                            <div class="tickets-list">
+                                <div class="ticket-item">
+                                    <div class="ticket-info">
+                                        <h4>Problème de chauffage</h4>
+                                        <p>Ticket #12345 - Créé le 15/12/2023</p>
+                                    </div>
+                                    <div class="ticket-status">
+                                        <span class="status-badge status-pending">En cours</span>
+                                    </div>
+                                    <div class="ticket-actions">
+                                        <button class="btn btn-sm btn-outline">Voir détails</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Settings Section -->
+                    <div class="content-section" id="settings">
+                        <div class="section-header">
+                            <h2>Paramètres</h2>
+                        </div>
+                        
+                        <div class="settings-grid">
+                            <div class="settings-card">
+                                <h3>Notifications</h3>
+                                <div class="setting-item">
+                                    <label class="setting-label">
+                                        <input type="checkbox" checked>
+                                        <span class="checkmark"></span>
+                                        Notifications par e-mail
+                                    </label>
+                                </div>
+                                <div class="setting-item">
+                                    <label class="setting-label">
+                                        <input type="checkbox" checked>
+                                        <span class="checkmark"></span>
+                                        Rappels de paiement
+                                    </label>
+                                </div>
+                                <div class="setting-item">
+                                    <label class="setting-label">
+                                        <input type="checkbox">
+                                        <span class="checkmark"></span>
+                                        Newsletter UNILOGIS
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="settings-card">
+                                <h3>Sécurité</h3>
+                                <div class="setting-item">
+                                    <button class="btn btn-outline">
+                                        <i class="fas fa-key"></i>
+                                        Changer le mot de passe
+                                    </button>
+                                </div>
+                                <div class="setting-item">
+                                    <button class="btn btn-outline">
+                                        <i class="fas fa-shield-alt"></i>
+                                        Authentification à deux facteurs
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="settings-card">
+                                <h3>Compte</h3>
+                                <div class="setting-item">
+                                    <button class="btn btn-outline">
+                                        <i class="fas fa-download"></i>
+                                        Télécharger mes données
+                                    </button>
+                                </div>
+                                <div class="setting-item">
+                                    <button class="btn btn-danger">
+                                        <i class="fas fa-trash"></i>
+                                        Supprimer mon compte
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- Edit Profile Modal -->
+    <div class="modal" id="edit-profile-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Modifier mes informations</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="edit-profile-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="edit-firstName">Prénom</label>
+                            <input type="text" id="edit-firstName" name="firstName" value="Marie">
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-lastName">Nom</label>
+                            <input type="text" id="edit-lastName" name="lastName" value="Dubois">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="edit-email">E-mail</label>
+                            <input type="email" id="edit-email" name="email" value="marie.dubois@email.fr">
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-phone">Téléphone</label>
+                            <input type="tel" id="edit-phone" name="phone" value="06 12 34 56 78">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-address">Adresse</label>
+                        <input type="text" id="edit-address" name="address" value="123 Rue de la Paix, 69000 Lyon">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="edit-university">Établissement</label>
+                            <input type="text" id="edit-university" name="university" value="Université de Lyon">
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-field">Filière</label>
+                            <input type="text" id="edit-field" name="field" value="Informatique">
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-actions">
+                <button type="button" class="btn btn-secondary" id="cancel-edit">Annuler</button>
+                <button type="submit" class="btn btn-primary" form="edit-profile-form">Sauvegarder</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Logout Confirmation Modal -->
+    <div class="modal" id="logout-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Confirmation de déconnexion</h3>
+            </div>
+            <div class="modal-body">
+                <p>Êtes-vous sûr de vouloir vous déconnecter ?</p>
+            </div>
+            <div class="modal-actions">
+                <button type="button" class="btn btn-secondary" id="cancel-logout">Annuler</button>
+                <button type="button" class="btn btn-primary" id="confirm-logout">Se déconnecter</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="fas fa-home"></i>
+                        <span>UNILOGIS</span>
+                    </div>
+                    <p>La plateforme de gestion résidentielle tout-en-un pour étudiants et jeunes actifs</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>NAVIGATION</h4>
+                        <ul>
+                            <li><a href="index.html">Accueil</a></li>
+                            <li><a href="logements.html">Logements</a></li>
+                            <li><a href="#apropos">À propos</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>LÉGAL</h4>
+                        <ul>
+                            <li><a href="#cgu">CGU</a></li>
+                            <li><a href="#confidentialite">Confidentialité</a></li>
+                            <li><a href="#cookies">Cookies</a></li>
+                            <li><a href="#mentions">Mentions légales</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 UNILOGIS. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ...existing code... -->
+
+<!-- Place ce script juste avant </body> -->
+<script>
+document.querySelectorAll('.profile-nav .nav-item').forEach(item => {
+    item.addEventListener('click', function(e) {
+        e.preventDefault();
+        // Retire 'active' des boutons
+        document.querySelectorAll('.profile-nav .nav-item').forEach(nav => nav.classList.remove('active'));
+        this.classList.add('active');
+        // Affiche la bonne section
+        const section = this.getAttribute('data-section');
+        document.querySelectorAll('.profile-content .content-section').forEach(sec => sec.classList.remove('active'));
+        document.getElementById(section).classList.add('active');
+    });
+});
+</script>
+</body>
+</html>
+</body>
+</html>
